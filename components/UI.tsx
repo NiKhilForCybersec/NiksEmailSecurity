@@ -47,7 +47,7 @@ export const UI: React.FC<UIProps> = ({ currentStepIndex, isPlaying, onPlayPause
       <div className="bg-slate-950/80 backdrop-blur-md p-2 sm:p-4 border-b border-slate-800 pointer-events-auto flex justify-between items-center z-10">
         <div>
             <h1 className="text-base sm:text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-            SecureMail Flow 3D
+            SecureMail Flow 3D ~ Nik
             </h1>
             <p className="text-xs text-slate-400 hidden sm:block">Enterprise Email Security Architecture Visualization</p>
         </div>
