@@ -1,0 +1,4 @@
+{
+  "name": "SecureMail Flow 3D",
+  "description": "A technical 3D visualization of the email security journey from a phishing sender to a corporate inbox, demonstrating SEG analysis, authentication (SPF/DKIM/DMARC), and threat detection."
+}
